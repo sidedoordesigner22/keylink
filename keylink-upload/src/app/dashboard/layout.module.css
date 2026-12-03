@@ -1,0 +1,22 @@
+.dashboardContainer {
+  display: flex;
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: calc(100vh - 70px);
+}
+
+.contentArea {
+  flex: 1;
+  padding: 3rem;
+  background: var(--bg-color);
+}
+
+@media (max-width: 768px) {
+  .dashboardContainer {
+    flex-direction: column;
+  }
+  
+  .contentArea {
+    padding: 1.5rem;
+  }
+}

@@ -1,0 +1,109 @@
+.container {
+  max-width: 600px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+  min-height: 60vh;
+}
+
+.formCard {
+  padding: 3rem;
+}
+
+.progress {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.progress::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--bg-color);
+  z-index: 1;
+  transform: translateY(-50%);
+}
+
+.step {
+  position: relative;
+  z-index: 2;
+  background: white;
+  padding: 0.5rem 1rem;
+  border-radius: 99px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border: 2px solid var(--bg-color);
+}
+
+.activeStep {
+  color: var(--primary-indigo);
+  border-color: var(--primary-indigo);
+  background: rgba(98, 67, 197, 0.05);
+}
+
+.formGroup {
+  margin-bottom: 2.5rem;
+}
+
+.formGroup h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.desc {
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+.label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.input, .select, .textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: var(--bg-color);
+  font-family: inherit;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  transition: all 0.2s;
+  outline: none;
+}
+
+.input:focus, .select:focus, .textarea:focus {
+  border-color: var(--primary-indigo);
+  box-shadow: 0 0 0 3px rgba(98, 67, 197, 0.1);
+  background: white;
+}
+
+.textarea {
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  .formCard {
+    padding: 1.5rem;
+  }
+  
+  .step {
+    font-size: 0.75rem;
+    padding: 0.5rem;
+  }
+}
